@@ -1,0 +1,31 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# FAISS index (generated at runtime)
+faiss_index/
+
+# Data (user uploads — don't commit)
+data/documents/*.pdf
+data/documents/*.docx
+data/documents/*.txt
+!data/documents/README.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

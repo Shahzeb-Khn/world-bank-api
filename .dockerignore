@@ -1,0 +1,11 @@
+.env
+.env.*
+.git
+.gitignore
+__pycache__
+*.pyc
+faiss_index/
+data/documents/*.pdf
+data/documents/*.docx
+README.md
+.DS_Store
